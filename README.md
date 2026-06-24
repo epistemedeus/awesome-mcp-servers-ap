@@ -449,6 +449,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🔒 <a name="security"></a>Security
 
+- [epistemedeus/skillguard](https://github.com/epistemedeus/skillguard) 📇 🏠 - Static scanner (CLI + MCP server) that vets a Claude Code skill, plugin, or MCP server for malware — secret/env exfiltration, install-time hooks, prompt injection, committed binaries — **before** you install it. Static-only: never executes the scanned code. `npx -y github:epistemedeus/skillguard mcp`
 > Tools for security needs. Enables securing code, finding vulnerabilies.
 
 - <img src="https://semgrep.dev/favicon.ico" height="14"/> [Semgrep](https://github.com/semgrep/mcp) - A MCP server for using [Semgrep](https://github.com/semgrep/semgrep) to scan code for security vulnerabilities.
